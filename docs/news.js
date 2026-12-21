@@ -1,6 +1,18 @@
 window.feed = {
-  "updated": "2026-12-21T05:56+00:00",
+  "updated": "2026-12-21T15:51+00:00",
   "items": [
+    [
+      "2026-12-21",
+      "The Guardian",
+      "Escalating US threats against Cuba raise fears of surprise attack",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjZ093VE5MWWZsQ3pFa2ZoanlXMUJQcGpZenNwazd2Z0JBY2J3djJpRWZRTHBsN25aNllmbjRCU1FKenptZ2NMYWtJTVVhWENRZ3VfTjhPRVp2WUpZODVOTm1ac1NCR056bm9FRTBwWUcwaWJ4Z1NiWW1tSHZFMms?oc=5"
+    ],
+    [
+      "2026-12-21",
+      "CNN",
+      "US pressure on Cuba is mounting",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxJb3VuMzlTeFcwODJYUGpfdzlKTTBocEhGU245MUxwc3NYbUxsR3JObEJyZWh5Q0dfdzhESVdDWjg4bGRPR2RaZGRaVHlXTkhHVGxOZXlsMnl4bGJTZlhVNWhweXpnWXU1WjliODZNN0FVYXVYSEpjWUlYNlNzUFJFTzJGdnJNUXZYYXVkXzRxTDA?oc=5"
+    ],
     [
       "2026-12-21",
       "NBC News",
@@ -33,15 +45,15 @@ window.feed = {
     ],
     [
       "2026-12-20",
-      "NPR",
-      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
-    ],
-    [
-      "2026-12-20",
       "CNN",
       "Cuba vows \u2018hell on Earth\u2019 for invaders as US plans potential military operation",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQ1MFFnN1VMN0NfS1h0WWJkcEJFTUZxTkFYUkkwNWY1NU8ybzZUYkR2VG1QN3h5VTR1ZHhBaVpfUk1nR3ZvbVNhNlJ5VmJfOWNGWGFWOFhkNVVRSkxVLUhFRTZnQllXTXlSaTF2Zkp0M18wdlpmS2Q0WVN6dmZaQk00UC1tWkt1MFJJaVg4STlDdXh1NFE?oc=5"
+    ],
+    [
+      "2026-12-20",
+      "NPR",
+      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
     ],
     [
       "2026-12-20",
@@ -108,18 +120,6 @@ window.feed = {
       "PBS",
       "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjdlX0twN3Nla2ExOTNDZVRlT3EwZTBiLXd2ZHhMRmVTS05CWTdvbE0wY0gwZk12aV81VUNVdXRiTUxwcmVCYThocHdVRFZpWHBhLWhaMll6bU5XaEZ0bUdNdTdLXzJzSVh0MFViS0E4bnBYVjVsR1NfSzFkYzM3LXYzaUQwTk5HUHJBZllzMW44OXN3VEZIZjZwbGQzc0xrMjhha25HLTZmanhrTU9qN1F2WnVCOUdSanpNVEdB?oc=5"
-    ],
-    [
-      "2026-12-18",
-      "NBC News",
-      "Trump administration considering intelligence-led mission against Cuba",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5"
-    ],
-    [
-      "2026-12-18",
-      "Al Jazeera",
-      "Cuba strengthens defences as US military pressure mounts",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUc2OF9pT29KTVkybi1zYkVrRGRvcVV1YXN5TW1GZ3lmbDdwbnBwUXpOOFNwZmhWdk1vZ1E5ZFZ5WFpoVnE2SXhLaS1JQzlvYzBuSWN1N1JhQWJMSWh2cVBpd3dxVGlxOWJ0UFhfZEdFYmE2Rmg3Tk1MVTdCLUR2Rk14SF9Wd2VmM0J4dElTaWdXYy1ueUZnZWhzWW5tenfSAaQBQVVfeXFMTnpvOXV3TkdsU3J4OHY1M3BweVpWSkNJZmZHR3ZSekNMSnZxancxdDkySl8yUWRuLTduTUN4R09YX1NXNEZCSEZZbUg0RDJsUkVPOTFka1lXd1F6WnViS0lhb1V6QTJsS19rTTI5RE8tbmxhOGtDX1NvYlhnS1RfOGF0TEZ4d25vNW14d2ctdkUtNGxtdEhiSEtzRzdJRVI3M043MHU?oc=5"
     ]
   ]
 }
