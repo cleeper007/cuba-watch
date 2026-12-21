@@ -1,23 +1,17 @@
 window.feed = {
-  "updated": "2026-12-20T20:14+00:00",
+  "updated": "2026-12-21T05:56+00:00",
   "items": [
+    [
+      "2026-12-21",
+      "NBC News",
+      "White House ramps pressure to \u2018accelerate\u2019 change in Cuba",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSTRQT0tuQVpYVDVPRW12UUl1VGJtZ2lkQTlMX05MVHd2aTdscVo1aWxiNGJaTTQwaWgtaFdNWnNoTVd4YXFhQUI1TzB6SHNHbkgxTnJmb2lJOGNZYXRweDgyNnFpMEtmaEZ2VzhKTjhaXy1uME5lT0VOX3RORW0wYWZ5YmFDdkVJZnM4VDNpbXJDazZtU0R4LWgxZlJIQWNsczA1bThiNXA?oc=5"
+    ],
     [
       "2026-12-20",
       "Al Jazeera",
       "Cuba \u2018ready for dialogue\u2019, ambassador to UN says",
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd1NTOXB1RnJlR1BndGlOR2hQMXFaTmxJSmhHVHhuWTJ1TnBnSkpUVmZ3LXpvcDF5eHN5ZWdjckVKVzlLQUdaWGhsczZPbmtyYkdXZEFEWTVrU093OG16MWZiOXltRE9mbE1rb0gzR3ZoNDBmcTdhT3BTRHhkUmJHV0gtejl1MXdLYVBRTlZDSHbSAZYBQVVfeXFMT1lkR1NqQzBrOHZhanpyZUZ5aUEzMkVFWTVsWFpIODNmMHllRXVhNW85bUQxdUZaanIxYUdBeGp6SEM4ZFBJUVVsQzFISU0yNEVnZG5HUm9CRkEwMEVZNk14Rk5Fc015b1k5dm1NSHdSU3k5VXdkZktVOXhNRm1RQ0xaZjFodlFtdDNHMHdFTFVBMm82RlZn?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "Al Jazeera",
-      "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXUtQWphTjAzR1ZWNm5kZlJTMU5VdHc2WFZLR0l4bC1OMXVKS0VQVXRLdXNDdHIwcVVIN0JQbktWOHg1OUVqckNPVDhQdncya2pOOEFtTVZPcnRMN3VfX3RiZGwxN09KV1dPYlZvOEVTYmU1S3ZIUlRKQ3QtVkVzUWwySE80U1ZXU1ZIVmhrZjRxLTFseUE0MHkyejcwbDBMX2JvS3ZFaXhoNXQ5SXB6TldxNTktUdIBuwFBVV95cUxQbzBFNDY4NFItNm5heFNnNmxjSkNWczB0b1VJR3JRTUh3NWtzejVJTTBHeVcwVkRrdGtaNEpyU1dFNEhlWnozS1o1QXpWbXJZXzdFeEJocE5UeU1rT2x5aThreTNjVnBLWkpBaFNQMjliWnQwSVViSFN1U0I4cklWbmx3dTRXNUU1TVZGOGFRZG9NeS1xYjZIOE5KZ05oeHdMT0JnLTQ4TnJ4aGtLb3I3V2xkcVZYUllSaGlz?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "NPR",
-      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
     ],
     [
       "2026-12-20",
@@ -27,15 +21,39 @@ window.feed = {
     ],
     [
       "2026-12-20",
+      "Al Jazeera",
+      "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXUtQWphTjAzR1ZWNm5kZlJTMU5VdHc2WFZLR0l4bC1OMXVKS0VQVXRLdXNDdHIwcVVIN0JQbktWOHg1OUVqckNPVDhQdncya2pOOEFtTVZPcnRMN3VfX3RiZGwxN09KV1dPYlZvOEVTYmU1S3ZIUlRKQ3QtVkVzUWwySE80U1ZXU1ZIVmhrZjRxLTFseUE0MHkyejcwbDBMX2JvS3ZFaXhoNXQ5SXB6TldxNTktUdIBuwFBVV95cUxQbzBFNDY4NFItNm5heFNnNmxjSkNWczB0b1VJR3JRTUh3NWtzejVJTTBHeVcwVkRrdGtaNEpyU1dFNEhlWnozS1o1QXpWbXJZXzdFeEJocE5UeU1rT2x5aThreTNjVnBLWkpBaFNQMjliWnQwSVViSFN1U0I4cklWbmx3dTRXNUU1TVZGOGFRZG9NeS1xYjZIOE5KZ05oeHdMT0JnLTQ4TnJ4aGtLb3I3V2xkcVZYUllSaGlz?oc=5"
+    ],
+    [
+      "2026-12-20",
       "CBS News",
       "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
       "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMEZQdXhfeHhtbGtOdDU5TzE3NTRwZlRTNVpWdjZXSU9lR3QtR183YWk3ZW9pYi1aS0RXSjVoZXhlZld3a19sd0ZuS1c2aHY4RjdyZC01MmpEbEdPZTZwdm1VeXk0QQ?oc=5"
     ],
     [
       "2026-12-20",
+      "NPR",
+      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
+    ],
+    [
+      "2026-12-20",
       "CNN",
       "Cuba vows \u2018hell on Earth\u2019 for invaders as US plans potential military operation",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQ1MFFnN1VMN0NfS1h0WWJkcEJFTUZxTkFYUkkwNWY1NU8ybzZUYkR2VG1QN3h5VTR1ZHhBaVpfUk1nR3ZvbVNhNlJ5VmJfOWNGWGFWOFhkNVVRSkxVLUhFRTZnQllXTXlSaTF2Zkp0M18wdlpmS2Q0WVN6dmZaQk00UC1tWkt1MFJJaVg4STlDdXh1NFE?oc=5"
+    ],
+    [
+      "2026-12-20",
+      "NBC News",
+      "New White House push to \u2018accelerate\u2019 change in Cuba",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNpbFNod3piZmNCREZwbFZCS3pJWlRpVDctZjcxUk14cjVGZVlXc21DTVl4SndCbHkyU0FQMEk4d3pXYjdVWTNjcWM2b0I0X29KSHg3aUZhSloweGFYd0hFNG5MYWRJNzQwX1RfQUpHeTZsUjNMUG5ZLW5iX1ZLb3pFTEVqREx2VGxHSm5MdmtyRjhpOHJlZHR1d0JsUkx3MnQ4WnRlXzY?oc=5"
+    ],
+    [
+      "2026-12-20",
+      "CNN",
+      "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
     ],
     [
       "2026-12-20",
@@ -63,15 +81,15 @@ window.feed = {
     ],
     [
       "2026-12-19",
-      "NBC News",
-      "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5"
-    ],
-    [
-      "2026-12-19",
       "CBS News",
       "3 people rescued after U.S. strike on alleged drug boat near Colombia",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ?oc=5"
+    ],
+    [
+      "2026-12-19",
+      "NBC News",
+      "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
+      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5"
     ],
     [
       "2026-12-19",
@@ -102,24 +120,6 @@ window.feed = {
       "Al Jazeera",
       "Cuba strengthens defences as US military pressure mounts",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUc2OF9pT29KTVkybi1zYkVrRGRvcVV1YXN5TW1GZ3lmbDdwbnBwUXpOOFNwZmhWdk1vZ1E5ZFZ5WFpoVnE2SXhLaS1JQzlvYzBuSWN1N1JhQWJMSWh2cVBpd3dxVGlxOWJ0UFhfZEdFYmE2Rmg3Tk1MVTdCLUR2Rk14SF9Wd2VmM0J4dElTaWdXYy1ueUZnZWhzWW5tenfSAaQBQVVfeXFMTnpvOXV3TkdsU3J4OHY1M3BweVpWSkNJZmZHR3ZSekNMSnZxancxdDkySl8yUWRuLTduTUN4R09YX1NXNEZCSEZZbUg0RDJsUkVPOTFka1lXd1F6WnViS0lhb1V6QTJsS19rTTI5RE8tbmxhOGtDX1NvYlhnS1RfOGF0TEZ4d25vNW14d2ctdkUtNGxtdEhiSEtzRzdJRVI3M043MHU?oc=5"
-    ],
-    [
-      "2026-12-18",
-      "Al Jazeera",
-      "Cuba\u2019s GDP collapses, US imposes new sanctions: What we know",
-      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5"
-    ],
-    [
-      "2026-12-18",
-      "Miami Herald",
-      "If there\u2019s a U.S. military action in Cuba, here\u2019s what it could look like",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjk2RTE4aGpkV3JHQ252YWJlMVlhdVFOM3N0UTdOYlZhVlUzYlMwanVjU3p4c09DNDlCNmFFNHRTQWdtWloxdXh6NThqYWlFWVlaa0RhTHNMbHJ1Wm5wNzFmZWVnLVI4VlZNSWdIN0V1SFg2R2xFM295c0liVldILTRtcnRTejRmSXVJTWJqa1rSAZABQVVfeXFMTldGaFVmY28taGFkZ2hyVUFDMm9sNll5U3k3a3pXNXJ0WFBITnlsU2FyX1o4Z2NJRG5Say00XzBIbDhNOU4xNlZ2ZTY4Rkt2NVExYVhPYUhtYzFGb1J5R3FyVDlfYjlqcWlvN1NOeW1zUmxiUDN4SWk4REJKQVZXODZ1S3BhRG9HSUZWODNEX2VW?oc=5"
-    ],
-    [
-      "2026-12-18",
-      "The Guardian",
-      "Cuba boosts military defences as it reports intensified US surveillance flights",
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmFqM3d0VkkwYTE5NWFtTDBicGltS2RSYjVMVmxiem1ONDhpTUU4N0MxTkVvOFo5UmtKZEFfTC0zb2ppMmdhUVdmSXcyMmw5SF92R2JtM1N6bTlQbEx3ZVlQTG10SkxESk5jbTMyQ25wZGs3VmdnSk9IZnpxTGVFYnJtSnZwdHFSMmZCOFZCSWRMOUJBYVMtWFN0b3RmblV2?oc=5"
     ]
   ]
 }
