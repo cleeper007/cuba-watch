@@ -1,6 +1,30 @@
 window.feed = {
-  "updated": "2026-12-22T00:52+00:00",
+  "updated": "2026-12-22T14:25+00:00",
   "items": [
+    [
+      "2026-12-22",
+      "Al Jazeera",
+      "China warns the US over threats to Cuba. What can it do?",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEM3bVpVUkNqOHM0anU1TGl5Vkw1QmxlVk90N21HS1BSQzRuMi1kTXduWjFHYmswQ1pYeFFWTW03VEgzS1d1S0RnVDNPd1dGcDR1UFVWcENObF9sQ2p2cGx0YTRoS2twaXdRRDVfMHNta25oajBseFloLUxJUHNaVEE1cWx0ZjhEM3ZoLXNlVHJJSVBNZ2pmVzlHWTLSAaIBQVVfeXFMTWJLRW01NmR4NnMtb1YyOElQbzhzOExFeC1pbkNsTUVOZmJkb1NwcDZYSVVHcnV3ZzZUWFRtOFliZmN3ZVA2TW0ydXRtRFpsMUlDSmlYbzNGSE1zVGl4T2ZjdHBVbXcwYzlHQm0xSlRTbTBDMHVFRUl3YmRKUy02dWVaRjFkbjVNNmRZT1NCVnFCbl9sdE1LOTE1dG5BT1VteDZB?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "CNN",
+      "US military conducting training near Cuba, Southern Command says",
+      "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVZXRTJqMGxId0wyQXlCSGxsdWdLbTBKUnZZVEY3WmhjcWYxZV8zLW4wWjZoWm5QQzRMZmlrMnR4d0FrYmVxNnlQVHgtWUhnanpKaWVSQ0tJclU4NFBMbUlzaV9hcEk0cXZWSWhqcXR6M3E0OWxqSEFGRWRocklYZy1ETQ?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "BBC",
+      "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "Reuters",
+      "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5"
+    ],
     [
       "2026-12-21",
       "The Guardian",
@@ -12,12 +36,6 @@ window.feed = {
       "Al Jazeera",
       "Cuba warns against US invasion: Will Trump topple its communist government?",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXUtQWphTjAzR1ZWNm5kZlJTMU5VdHc2WFZLR0l4bC1OMXVKS0VQVXRLdXNDdHIwcVVIN0JQbktWOHg1OUVqckNPVDhQdncya2pOOEFtTVZPcnRMN3VfX3RiZGwxN09KV1dPYlZvOEVTYmU1S3ZIUlRKQ3QtVkVzUWwySE80U1ZXU1ZIVmhrZjRxLTFseUE0MHkyejcwbDBMX2JvS3ZFaXhoNXQ5SXB6TldxNTktUdIBuwFBVV95cUxQbzBFNDY4NFItNm5heFNnNmxjSkNWczB0b1VJR3JRTUh3NWtzejVJTTBHeVcwVkRrdGtaNEpyU1dFNEhlWnozS1o1QXpWbXJZXzdFeEJocE5UeU1rT2x5aThreTNjVnBLWkpBaFNQMjliWnQwSVViSFN1U0I4cklWbmx3dTRXNUU1TVZGOGFRZG9NeS1xYjZIOE5KZ05oeHdMT0JnLTQ4TnJ4aGtLb3I3V2xkcVZYUllSaGlz?oc=5"
-    ],
-    [
-      "2026-12-21",
-      "BBC",
-      "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5"
     ],
     [
       "2026-12-21",
@@ -102,24 +120,6 @@ window.feed = {
       "AP",
       "Pope welcomes Cuba\u2019s Christmas prisoner release",
       "https://apnews.com/article/f33bf3ab8b3c7c2524795e94ae2dfa36"
-    ],
-    [
-      "2026-12-19",
-      "Al Jazeera",
-      "Cuba\u2019s leader warns of \u2018hell on earth\u2019 if attacked as tensions with US rise",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHJKaktsM2NJaGFzVXVTOUMwbGpVNXUxbnpWN1Z4UGtDeDRTVERSeGRsTmI2UzNMc05wMGRfR1cya3dCNU9mSHZQOFZiV2YzY2NaOE5YQWxSWU55U19jcktEQ1J4Q1ZRdldrTjZ1dE1OTWlyNUFvdDFtc054SzNzZDdna2E2bUkxcGpDV2s1ZFhYRkk3SS1GYnlOeENHb1dpbGlmb2M0WXFGUUFRVzdNOFJrME7SAboBQVVfeXFMT2FBNDBFT25IVnFYaEcya1NJV0h5Zkd2b05sYmo0WEx2QzM1Z0VhbDJidmtDU1AtQmRtQ0dRYV9jdGRHNzdsS3lob0Mya3gzU0RpT2pHcGNDeEZqTnp5VnZIV2d3UjBVZzFscFlaZG4xTXJZd3JiSnlmcXZCRmhlUmhLS2ZSOFpjVjQydzl6OS1DbnctY3EtaHdSbVJhekg3RVhRVS14Y0JXLWl0OTV2SnlFWHNEOUNFQkhB?oc=5"
-    ],
-    [
-      "2026-12-19",
-      "CBS News",
-      "Reports of possible U.S. military action in Cuba stir hope, skepticism among South Florida Cuban Americans",
-      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHNJX196aVlOT1NQdVJlSWE5SUhLT3BOQlh4RHRRcE5EejJYTUpmZzRjR001Rlc5NWdVUnFmTGF3U085T011NVl5eW5QQUN6T2lxZHgwNFZaTXp0WHRLdXJkOUVRYzB3LV9JcUlDdkdRU0lvd2FtREJqOTNndkU3OVp3d1RWM2hNTEp1aWlfekpZU0NrX19wMnFHcjhkVDhJc2tBaG92bU5ZMDJsYkNtaG1JNGxqaVN4V2lXb3YyUUtGSFFSemlndFRVUkU1aFVmcFJxOThEdw?oc=5"
-    ],
-    [
-      "2026-12-19",
-      "NBC News",
-      "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5"
     ]
   ]
 }
