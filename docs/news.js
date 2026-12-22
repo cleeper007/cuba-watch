@@ -1,5 +1,5 @@
 window.feed = {
-  "updated": "2026-12-21T15:51+00:00",
+  "updated": "2026-12-22T00:52+00:00",
   "items": [
     [
       "2026-12-21",
@@ -9,9 +9,39 @@ window.feed = {
     ],
     [
       "2026-12-21",
+      "Al Jazeera",
+      "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXUtQWphTjAzR1ZWNm5kZlJTMU5VdHc2WFZLR0l4bC1OMXVKS0VQVXRLdXNDdHIwcVVIN0JQbktWOHg1OUVqckNPVDhQdncya2pOOEFtTVZPcnRMN3VfX3RiZGwxN09KV1dPYlZvOEVTYmU1S3ZIUlRKQ3QtVkVzUWwySE80U1ZXU1ZIVmhrZjRxLTFseUE0MHkyejcwbDBMX2JvS3ZFaXhoNXQ5SXB6TldxNTktUdIBuwFBVV95cUxQbzBFNDY4NFItNm5heFNnNmxjSkNWczB0b1VJR3JRTUh3NWtzejVJTTBHeVcwVkRrdGtaNEpyU1dFNEhlWnozS1o1QXpWbXJZXzdFeEJocE5UeU1rT2x5aThreTNjVnBLWkpBaFNQMjliWnQwSVViSFN1U0I4cklWbmx3dTRXNUU1TVZGOGFRZG9NeS1xYjZIOE5KZ05oeHdMT0JnLTQ4TnJ4aGtLb3I3V2xkcVZYUllSaGlz?oc=5"
+    ],
+    [
+      "2026-12-21",
+      "BBC",
+      "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fUHZUT1ZTNTJfTU81MVk2b2gzRGNrMFlCME01WUJXal85ODFkMmJqM3VFdXYwRlp5WThvM2FhNFZUMUx4WEVLcDNOOGZXQXVmdGkwQ2ZKU1VlZzQ?oc=5"
+    ],
+    [
+      "2026-12-21",
+      "CBS News",
+      "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR25STEJQaFVvd2kzc0J3V290b2xOdWdwRGZOQnhPRS1vNWF6SlZtczQ2Qm0xbHEzU0ZTZDlPZ3NVRVg0c3pPSS1lX1V2cEktOWoyVTM4STRwd3ZyMkdRSW50QXZ5bHA4U0c1bW9IY29rbkpNRjAwMXFsZ28zdFVxYXJ3MUJwY1IzclRyRWxhQ2IxZkdnZzBreFpWUmhjLXhR?oc=5"
+    ],
+    [
+      "2026-12-21",
+      "CNN",
+      "Cuba prepares to defend itself as tensions with US rise",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGpHSGVRaTlPV0R4V0FCUVJtcWF3c2dNTGJzYnZRWE5wQ3RkaEpSUm5iNzVlcVRNQ0Q2LVpxYnUxU0N6SDl6cXB3b0N2NF9XYnVMd1ZXTmR3eWhRTEg2MFFPM2xPT1JoM25YS19zZDNKZ29UUVFIQUF6ZlRyaDhBYzhWa0cycjA2amk3eFdCaUNhRGVOVnV4Y01FLW02U3NyMWp3TDlwUDJzZXI5Rjd3?oc=5"
+    ],
+    [
+      "2026-12-21",
       "CNN",
       "US pressure on Cuba is mounting",
       "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxJb3VuMzlTeFcwODJYUGpfdzlKTTBocEhGU245MUxwc3NYbUxsR3JObEJyZWh5Q0dfdzhESVdDWjg4bGRPR2RaZGRaVHlXTkhHVGxOZXlsMnl4bGJTZlhVNWhweXpnWXU1WjliODZNN0FVYXVYSEpjWUlYNlNzUFJFTzJGdnJNUXZYYXVkXzRxTDA?oc=5"
+    ],
+    [
+      "2026-12-21",
+      "CNN",
+      "As Trump floats invading Cuba, caution flags go up \u2014 including from Rubio",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5"
     ],
     [
       "2026-12-21",
@@ -33,12 +63,6 @@ window.feed = {
     ],
     [
       "2026-12-20",
-      "Al Jazeera",
-      "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLXUtQWphTjAzR1ZWNm5kZlJTMU5VdHc2WFZLR0l4bC1OMXVKS0VQVXRLdXNDdHIwcVVIN0JQbktWOHg1OUVqckNPVDhQdncya2pOOEFtTVZPcnRMN3VfX3RiZGwxN09KV1dPYlZvOEVTYmU1S3ZIUlRKQ3QtVkVzUWwySE80U1ZXU1ZIVmhrZjRxLTFseUE0MHkyejcwbDBMX2JvS3ZFaXhoNXQ5SXB6TldxNTktUdIBuwFBVV95cUxQbzBFNDY4NFItNm5heFNnNmxjSkNWczB0b1VJR3JRTUh3NWtzejVJTTBHeVcwVkRrdGtaNEpyU1dFNEhlWnozS1o1QXpWbXJZXzdFeEJocE5UeU1rT2x5aThreTNjVnBLWkpBaFNQMjliWnQwSVViSFN1U0I4cklWbmx3dTRXNUU1TVZGOGFRZG9NeS1xYjZIOE5KZ05oeHdMT0JnLTQ4TnJ4aGtLb3I3V2xkcVZYUllSaGlz?oc=5"
-    ],
-    [
-      "2026-12-20",
       "CBS News",
       "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
       "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMEZQdXhfeHhtbGtOdDU5TzE3NTRwZlRTNVpWdjZXSU9lR3QtR183YWk3ZW9pYi1aS0RXSjVoZXhlZld3a19sd0ZuS1c2aHY4RjdyZC01MmpEbEdPZTZwdm1VeXk0QQ?oc=5"
@@ -51,27 +75,27 @@ window.feed = {
     ],
     [
       "2026-12-20",
-      "NPR",
-      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
-    ],
-    [
-      "2026-12-20",
       "NBC News",
       "New White House push to \u2018accelerate\u2019 change in Cuba",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNpbFNod3piZmNCREZwbFZCS3pJWlRpVDctZjcxUk14cjVGZVlXc21DTVl4SndCbHkyU0FQMEk4d3pXYjdVWTNjcWM2b0I0X29KSHg3aUZhSloweGFYd0hFNG5MYWRJNzQwX1RfQUpHeTZsUjNMUG5ZLW5iX1ZLb3pFTEVqREx2VGxHSm5MdmtyRjhpOHJlZHR1d0JsUkx3MnQ4WnRlXzY?oc=5"
     ],
     [
       "2026-12-20",
-      "CNN",
-      "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
+      "NPR",
+      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
     ],
     [
       "2026-12-20",
       "CBS News",
       "4 more killed in latest U.S. strike on alleged drug boat in Caribbean, Pentagon says",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVdSTzhCMTg5MkpyWGVqMkhRb21GeWdFNXdxZTZKWkNXUFZYY1pGTTVwdk1GUGV1eFBEa19iNVhkd3ZHR2ZOeTNhZFl0bi1XeWNCSGpSellEREVKUUhuVTEzNTJ6a1FUQ2xBamZJZ3pUV25qcjBRV2lRcENzcTFsdndTNXFrby1Wd0c2dlM0UQ?oc=5"
+    ],
+    [
+      "2026-12-20",
+      "CNN",
+      "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
     ],
     [
       "2026-12-20",
@@ -93,33 +117,9 @@ window.feed = {
     ],
     [
       "2026-12-19",
-      "CBS News",
-      "3 people rescued after U.S. strike on alleged drug boat near Colombia",
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ?oc=5"
-    ],
-    [
-      "2026-12-19",
       "NBC News",
       "3 people survive U.S. military strike on alleged drug-smuggling vessel in eastern Pacific",
       "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWw0V0JldlprSmM2QzJWUUJsMzRib0k0cHhYQjZBdkpJVG1kN1hmWml3Mk56ZXNpMUZUYzNDRGhrWEhOMy1STl9ZNzRXc3Z3YVhTcmpUVFFLY0tjUzgyY2hRZzFwcU5pOF9RZW5ZYy1KNTVTRllKMXgzMTJxOHhrRmJhOWlpVWlubHJCbm9BV0pha3lOT0puUTFOamtvQWF3TnBFZ0RmblNoUnhuNlN0QWZ1RQ?oc=5"
-    ],
-    [
-      "2026-12-19",
-      "AP",
-      "Federal judge bars use of Guant\u00e1namo for immigrants awaiting deportation",
-      "https://apnews.com/article/3b26a53c6cd44c555219ebec322992d4"
-    ],
-    [
-      "2026-12-19",
-      "AP",
-      "US reports four killed in Caribbean boat strike",
-      "https://apnews.com/article/9d7dab04c8464eff230a96249c904351"
-    ],
-    [
-      "2026-12-18",
-      "PBS",
-      "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVjdlX0twN3Nla2ExOTNDZVRlT3EwZTBiLXd2ZHhMRmVTS05CWTdvbE0wY0gwZk12aV81VUNVdXRiTUxwcmVCYThocHdVRFZpWHBhLWhaMll6bU5XaEZ0bUdNdTdLXzJzSVh0MFViS0E4bnBYVjVsR1NfSzFkYzM3LXYzaUQwTk5HUHJBZllzMW44OXN3VEZIZjZwbGQzc0xrMjhha25HLTZmanhrTU9qN1F2WnVCOUdSanpNVEdB?oc=5"
     ]
   ]
 }
