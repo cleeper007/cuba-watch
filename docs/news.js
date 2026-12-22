@@ -1,11 +1,29 @@
 window.feed = {
-  "updated": "2026-12-22T14:25+00:00",
+  "updated": "2026-12-22T23:22+00:00",
   "items": [
+    [
+      "2026-12-22",
+      "BBC",
+      "Why are tensions high between the US and Cuba right now?",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "Miami Herald",
+      "U.S. military holds drills near Guant\u00e1namo; pushback against Cuba action grows",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdwSWRDRlJyM2M0bGVvb3cyVkJOT0RHZVZoOTR3WEM0NTFGRW05d0l6VV9yLWE2ZWZqWTQwTUhfbTVmWG80WEpCOG04MXhhVWMzOHNmcGtzYm1LSGZPN2VfTHZscERic1kwQ0NEcUxrdTZsa3lLSlhJNkxscHVfNHZydVEwVDVLWWdxaGhDR0TSAZABQVVfeXFMT1BJcTBsV2YxWEE0ZzlhUGN1Ylhzb2xZc3pYZTRtZnhyMnNLUklLS0RTS01UYjdERzBUeUxlVmk0SjVMXzMtbkctdFo3cWx2WUhfQ1ZsdkxVcDY0Ri1CemtQdWpZOXhKTEFrRzQyb2V1YlFMWHNYRUhCZjhYdG50TmpfNTlBVkd4RTY2RlV2eUNE?oc=5"
+    ],
     [
       "2026-12-22",
       "Al Jazeera",
       "China warns the US over threats to Cuba. What can it do?",
       "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEM3bVpVUkNqOHM0anU1TGl5Vkw1QmxlVk90N21HS1BSQzRuMi1kTXduWjFHYmswQ1pYeFFWTW03VEgzS1d1S0RnVDNPd1dGcDR1UFVWcENObF9sQ2p2cGx0YTRoS2twaXdRRDVfMHNta25oajBseFloLUxJUHNaVEE1cWx0ZjhEM3ZoLXNlVHJJSVBNZ2pmVzlHWTLSAaIBQVVfeXFMTWJLRW01NmR4NnMtb1YyOElQbzhzOExFeC1pbkNsTUVOZmJkb1NwcDZYSVVHcnV3ZzZUWFRtOFliZmN3ZVA2TW0ydXRtRFpsMUlDSmlYbzNGSE1zVGl4T2ZjdHBVbXcwYzlHQm0xSlRTbTBDMHVFRUl3YmRKUy02dWVaRjFkbjVNNmRZT1NCVnFCbl9sdE1LOTE1dG5BT1VteDZB?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "The Guardian",
+      "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXFzRlF5bnd3Ull6VEVXZmhQLTFGQ1ZsTlA0TnlMZ2RYZmJfRUZaUG1IeUlCSkszRXp0d1kwOGFITlJOZW91QUhPbk5aM2VhejRSeklCUmhfeEZrdkVRYkhybk9ZdktBb2lsUkQ0RDhFeXJmTmpDYkxieGJNaWRVUjVzU3oxemV4OXNWWFA4dE9qdjJBaXVPazduWHFQSWM2?oc=5"
     ],
     [
       "2026-12-22",
@@ -24,6 +42,12 @@ window.feed = {
       "Reuters",
       "US military holds drills near Guantanamo Bay in Cuba as tension rises",
       "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd3J5cTRUcml1QkV2NHN3UGprYkNRVXVNcG9Zd2t5cVd3Nmw0Y01EdlFJRk9RSEM1SEg0Znc5ZnlHcWlrTFp0VHlIVHcySUsxa3J3dkp0MGxodFd3Q2NMajhHUGFoMmEtOWhXbmhMaFZTdmZOUWpIVTZyZjVyYzBJeHJnd0JBOUoteVhVRW9GcmFFR0Q4cmlTSS1nMm5UcjU1RDA3NlEwTFZSQ21obi00cHZwem8?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "CBS News",
+      "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RVkdKYWg0eTZDcVk0U3l2YmF3OG1TOUI4NDJBWC1WSUJvSjBlTDc3Q2dnVVJtc0NQNFBhN3hWek9lQ0RDTHA3X2QyakNSY2FTVWpSLW44NXk3OVNMdW1LcF95SURZUFlnQ19scEhremdnS0c4RXhMemFoV1BHUQ?oc=5"
     ],
     [
       "2026-12-21",
@@ -52,14 +76,14 @@ window.feed = {
     [
       "2026-12-21",
       "CNN",
-      "US pressure on Cuba is mounting",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxJb3VuMzlTeFcwODJYUGpfdzlKTTBocEhGU245MUxwc3NYbUxsR3JObEJyZWh5Q0dfdzhESVdDWjg4bGRPR2RaZGRaVHlXTkhHVGxOZXlsMnl4bGJTZlhVNWhweXpnWXU1WjliODZNN0FVYXVYSEpjWUlYNlNzUFJFTzJGdnJNUXZYYXVkXzRxTDA?oc=5"
+      "As Trump floats invading Cuba, caution flags go up \u2014 including from Rubio",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5"
     ],
     [
       "2026-12-21",
       "CNN",
-      "As Trump floats invading Cuba, caution flags go up \u2014 including from Rubio",
-      "https://news.google.com/rss/articles/CBMickFVX3lxTE5iNmNka3BLZzNndXRtN0dKZVBCZTJ5OXBZcEx3NmJuQUJMNG1PUW10OFZkcmtHTC0zNDNEWW1TOUROSTE2UzBuZ1Robm1DdlNGYXFYNzlZY2tVS0trWmJoQ3FXMHNaVGpYQ3BHbFR0b3d6QQ?oc=5"
+      "US pressure on Cuba is mounting",
+      "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGxJb3VuMzlTeFcwODJYUGpfdzlKTTBocEhGU245MUxwc3NYbUxsR3JObEJyZWh5Q0dfdzhESVdDWjg4bGRPR2RaZGRaVHlXTkhHVGxOZXlsMnl4bGJTZlhVNWhweXpnWXU1WjliODZNN0FVYXVYSEpjWUlYNlNzUFJFTzJGdnJNUXZYYXVkXzRxTDA?oc=5"
     ],
     [
       "2026-12-21",
@@ -96,30 +120,6 @@ window.feed = {
       "NBC News",
       "New White House push to \u2018accelerate\u2019 change in Cuba",
       "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZTNpbFNod3piZmNCREZwbFZCS3pJWlRpVDctZjcxUk14cjVGZVlXc21DTVl4SndCbHkyU0FQMEk4d3pXYjdVWTNjcWM2b0I0X29KSHg3aUZhSloweGFYd0hFNG5MYWRJNzQwX1RfQUpHeTZsUjNMUG5ZLW5iX1ZLb3pFTEVqREx2VGxHSm5MdmtyRjhpOHJlZHR1d0JsUkx3MnQ4WnRlXzY?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "NPR",
-      "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZk54U0EwYTlzcU5rSy14X2RIQ05RdnYtQ0tKbjlHU21IQVFUUDlFaWRsODdQRVhCQjRXRUZYNU1mUmMzZUpWdnhKU0xGdmtkRXZwYUFGT3N5WTZCTFZ5Y0QyM1Z2NldVeE9hRURGcHlBbXpnWHZoY0RseHBSdlFGckRnYzdraFhRTFVROGUyS2hhMU1EeWtVYTVFV3VmdWIzejIzZnVwYl9LcDh2a0t5OE0tUXdZR2JiZXA1TFJPdDhuWENDZWZB?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "CBS News",
-      "4 more killed in latest U.S. strike on alleged drug boat in Caribbean, Pentagon says",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVdSTzhCMTg5MkpyWGVqMkhRb21GeWdFNXdxZTZKWkNXUFZYY1pGTTVwdk1GUGV1eFBEa19iNVhkd3ZHR2ZOeTNhZFl0bi1XeWNCSGpSellEREVKUUhuVTEzNTJ6a1FUQ2xBamZJZ3pUV25qcjBRV2lRcENzcTFsdndTNXFrby1Wd0c2dlM0UQ?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "CNN",
-      "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFVqTDBkNC1KdUh0alhKWGRybm9KUk0wX0stRHRJNTJmWmNaUzJxNmNjSWFjS3doUG1pWXdSWWZXOERoZklUSEpkZkdZWXZnT3NPa3JFMDYtcnhPX0puZHJZRWVHZkFLdkFWZU1tcm81R3V6VW4waG82U1JCZDhlc1VBSnM?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "AP",
-      "Pope welcomes Cuba\u2019s Christmas prisoner release",
-      "https://apnews.com/article/f33bf3ab8b3c7c2524795e94ae2dfa36"
     ]
   ]
 }
