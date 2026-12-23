@@ -1,17 +1,11 @@
 window.feed = {
-  "updated": "2026-12-22T23:22+00:00",
+  "updated": "2026-12-23T06:19+00:00",
   "items": [
     [
       "2026-12-22",
       "BBC",
       "Why are tensions high between the US and Cuba right now?",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
-    ],
-    [
-      "2026-12-22",
-      "Miami Herald",
-      "U.S. military holds drills near Guant\u00e1namo; pushback against Cuba action grows",
-      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdwSWRDRlJyM2M0bGVvb3cyVkJOT0RHZVZoOTR3WEM0NTFGRW05d0l6VV9yLWE2ZWZqWTQwTUhfbTVmWG80WEpCOG04MXhhVWMzOHNmcGtzYm1LSGZPN2VfTHZscERic1kwQ0NEcUxrdTZsa3lLSlhJNkxscHVfNHZydVEwVDVLWWdxaGhDR0TSAZABQVVfeXFMT1BJcTBsV2YxWEE0ZzlhUGN1Ylhzb2xZc3pYZTRtZnhyMnNLUklLS0RTS01UYjdERzBUeUxlVmk0SjVMXzMtbkctdFo3cWx2WUhfQ1ZsdkxVcDY0Ri1CemtQdWpZOXhKTEFrRzQyb2V1YlFMWHNYRUhCZjhYdG50TmpfNTlBVkd4RTY2RlV2eUNE?oc=5"
     ],
     [
       "2026-12-22",
@@ -48,6 +42,18 @@ window.feed = {
       "CBS News",
       "U.S. ramps up military activity near Cuba as tensions with Havana escalate",
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RVkdKYWg0eTZDcVk0U3l2YmF3OG1TOUI4NDJBWC1WSUJvSjBlTDc3Q2dnVVJtc0NQNFBhN3hWek9lQ0RDTHA3X2QyakNSY2FTVWpSLW44NXk3OVNMdW1LcF95SURZUFlnQ19scEhremdnS0c4RXhMemFoV1BHUQ?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "France 24",
+      "US holds military drills near Cuba as tensions grow",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSXU0Y2lMWWoza0RucHVUTDRDdWJJbnFVS1NrQ1Ryd3RWeHNOWVBJdEg0bFc0eVNndVlsclRZRTVoajE4NEhWRUZKc2k3dmJXakpMY19Hb3FycTJxVnFRLUgwQnM3RnJOSFgyV2VUeHdQQVc0d3NCNTJPX3dfUzhhQTR3Q2J3UGVqV2RDSDV5RzhFQW1hNkc2dHpUckpEdVU?oc=5"
+    ],
+    [
+      "2026-12-22",
+      "Miami Herald",
+      "U.S. military holds drills near Guant\u00e1namo; pushback against Cuba action grows",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkdwSWRDRlJyM2M0bGVvb3cyVkJOT0RHZVZoOTR3WEM0NTFGRW05d0l6VV9yLWE2ZWZqWTQwTUhfbTVmWG80WEpCOG04MXhhVWMzOHNmcGtzYm1LSGZPN2VfTHZscERic1kwQ0NEcUxrdTZsa3lLSlhJNkxscHVfNHZydVEwVDVLWWdxaGhDR0TSAZABQVVfeXFMT1BJcTBsV2YxWEE0ZzlhUGN1Ylhzb2xZc3pYZTRtZnhyMnNLUklLS0RTS01UYjdERzBUeUxlVmk0SjVMXzMtbkctdFo3cWx2WUhfQ1ZsdkxVcDY0Ri1CemtQdWpZOXhKTEFrRzQyb2V1YlFMWHNYRUhCZjhYdG50TmpfNTlBVkd4RTY2RlV2eUNE?oc=5"
     ],
     [
       "2026-12-21",
@@ -108,12 +114,6 @@ window.feed = {
       "CBS News",
       "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
       "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNMEZQdXhfeHhtbGtOdDU5TzE3NTRwZlRTNVpWdjZXSU9lR3QtR183YWk3ZW9pYi1aS0RXSjVoZXhlZld3a19sd0ZuS1c2aHY4RjdyZC01MmpEbEdPZTZwdm1VeXk0QQ?oc=5"
-    ],
-    [
-      "2026-12-20",
-      "CNN",
-      "Cuba vows \u2018hell on Earth\u2019 for invaders as US plans potential military operation",
-      "https://news.google.com/rss/articles/CBMilgFBVV95cUxNXzQ1MFFnN1VMN0NfS1h0WWJkcEJFTUZxTkFYUkkwNWY1NU8ybzZUYkR2VG1QN3h5VTR1ZHhBaVpfUk1nR3ZvbVNhNlJ5VmJfOWNGWGFWOFhkNVVRSkxVLUhFRTZnQllXTXlSaTF2Zkp0M18wdlpmS2Q0WVN6dmZaQk00UC1tWkt1MFJJaVg4STlDdXh1NFE?oc=5"
     ],
     [
       "2026-12-20",
