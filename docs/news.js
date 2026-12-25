@@ -1,5 +1,5 @@
 window.feed = {
-  "updated": "2026-12-25T06:34+00:00",
+  "updated": "2026-12-25T18:52+00:00",
   "items": [
     [
       "2026-12-25",
@@ -9,9 +9,21 @@ window.feed = {
     ],
     [
       "2026-12-25",
-      "Reuters",
-      "Cuba on edge as rumors of potential US military action rattle island",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5"
+      "BBC",
+      "Why are tensions high between the US and Cuba right now?",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
+    ],
+    [
+      "2026-12-25",
+      "Al Jazeera",
+      "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTFwQXhWRXZzZXRvUW5FaUlQRFlMWXBVbHhILTJ3c1NRbGg2UWo5WWlfZ2tHOFRyenpCREd3M0ZVUHZZOXF5MzNQM3l3aWlvUzNaT3g0UjRZUjRZSmthQVBnZGpZZ3RscVpGVlRkakpRNkJ5ZmNfVk5qRTFFWndUN0ZFWmF6RUVZMnlaNzFpZHVhOUNETU81QXl2cFdFNWJCa1R4ZlRBNGxPMHJx0gGyAUFVX3lxTFAteXpZM3Jld0tUQzhOZFJOUzdEWEw0bXZ2OFZHdzFNUkdIVmZvV0lWcC1ncG50WHR4SmRlUFRqYjE3eG1xUVBSLVJsUFc4eGdQLVpvdml1RTdnRGo2YlhQVUhSVURFWWo4ejlQRU9FSk9HVGYzWUpkNzI2WTRHR29sSTFQUjFjWFROblU2NVcxR0xPaDhLbC02NUhZai16TlVDYzlOR3lSMFA1X3F4VWVQd0E?oc=5"
+    ],
+    [
+      "2026-12-25",
+      "France 24",
+      "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE5ZczV1OEhyeVB1OFFhbExTZFU3S1p2N1NIZkNVX3pTYmJUZzNYNXZLZFJxR21pNTJaUXVHblpHdEVTcl9nbGtHZGdpVFBzZi1ORkhpU1EzelRuZGpicXpFb3EyZGc4SHRTejQ4WERFVHZvbnBrbWlWelhZLU9QWlR0TWNQV0lTMTdtTWs4T0hJc1I0NVNDRXFKQTJwX0gxaUZEREZMczBTQW5hYzFhbk9LSk5TWFlqWnlCcThWVWhKLUJuVElGc3VKdw?oc=5"
     ],
     [
       "2026-12-25",
@@ -20,16 +32,22 @@ window.feed = {
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5"
     ],
     [
-      "2026-12-24",
-      "BBC",
-      "Why are tensions high between the US and Cuba right now?",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
+      "2026-12-25",
+      "Reuters",
+      "Cuba on edge as rumors of potential US military action rattle island",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5"
     ],
     [
       "2026-12-24",
       "CBS News",
       "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
       "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTlrREVUNmN5R2dfN3dnN0tWOWFoZHI3aTRZRXBiRkNHME83T05qaXZSd05KMlhZSnJRbnNHRHUtYXNEdGZ6MVh3aVZ2dkJtbWRTYndwN1ptNE1udU51UjhNa29NLUZNZXRGQWprdWJTcUtqazNhUEJNcTBOUndla01XbXVsMGRNZnlabVIwNmY0VUUtQmc?oc=5"
+    ],
+    [
+      "2026-12-24",
+      "BBC",
+      "Watch: Why talk of US military action against Cuba is growing",
+      "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uQmtZM2ZDNXc0Wmd4ZGRTZWlJN0k1ZkFWbHduNGZrLXhQLWd0QWVhVnF1WWpwUkRmcW9jTzNwdENaVjVXU3JoaGYxM1BYeVlPclFCaHFTemg?oc=5"
     ],
     [
       "2026-12-24",
@@ -102,24 +120,6 @@ window.feed = {
       "CNN",
       "Trump\u2019s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw?oc=5"
-    ],
-    [
-      "2026-12-23",
-      "The Guardian",
-      "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-      "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTZSTXpqdXZzeHpubk5MLWJFeUVjUnV1TkxRWFhUanVVaVRzekU1WWZpcFI4QlFCQjFjTlRqbXpvMEVOUGtja3A3ZUVpbFIzY2p5RjJEY3k0a3FxTktJZTI2N0lvU1dwTWMza2dXS3dQdHY3X0VvSk5pRDctZ1R0NURTQUFydGU4S2dLdzVYbmxCblk0NlNjeTNlMjVvOTFkbDRXNkhsWnZxUGZQUXNsUldLMGt2eElNc3ZqX0YxRWlvdFljbW40NnFkR0FtWDhsUTJieDB3OUVTb2c0R1czT2Q0NDQxZ0ljZllOQ0FJalZuLUhGTkFR?oc=5"
-    ],
-    [
-      "2026-12-23",
-      "CNN",
-      "Trump\u2019s threats and a spiraling economic crisis deepens the Christmas misery for Cubans",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw?oc=5"
-    ],
-    [
-      "2026-12-22",
-      "Al Jazeera",
-      "China warns the US over threats to Cuba. What can it do?",
-      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUEM3bVpVUkNqOHM0anU1TGl5Vkw1QmxlVk90N21HS1BSQzRuMi1kTXduWjFHYmswQ1pYeFFWTW03VEgzS1d1S0RnVDNPd1dGcDR1UFVWcENObF9sQ2p2cGx0YTRoS2twaXdRRDVfMHNta25oajBseFloLUxJUHNaVEE1cWx0ZjhEM3ZoLXNlVHJJSVBNZ2pmVzlHWTLSAaIBQVVfeXFMTWJLRW01NmR4NnMtb1YyOElQbzhzOExFeC1pbkNsTUVOZmJkb1NwcDZYSVVHcnV3ZzZUWFRtOFliZmN3ZVA2TW0ydXRtRFpsMUlDSmlYbzNGSE1zVGl4T2ZjdHBVbXcwYzlHQm0xSlRTbTBDMHVFRUl3YmRKUy02dWVaRjFkbjVNNmRZT1NCVnFCbl9sdE1LOTE1dG5BT1VteDZB?oc=5"
     ]
   ]
 }
