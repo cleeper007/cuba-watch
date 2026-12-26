@@ -1,17 +1,35 @@
 window.feed = {
-  "updated": "2026-12-25T18:52+00:00",
+  "updated": "2026-12-26T06:19+00:00",
   "items": [
     [
-      "2026-12-25",
+      "2026-12-26",
+      "Reuters",
+      "US warship spotted off Cuba as fears of military strike mount",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+    ],
+    [
+      "2026-12-26",
       "Al Jazeera",
-      "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
-      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5"
+      "US warship spotted off Cuban coast as fears of strike grow",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5"
+    ],
+    [
+      "2026-12-25",
+      "CBS News",
+      "Trinidad and Tobago recalls its diplomats from Cuba",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFONzI4aW9qa05aTDhOeUk5T05tZ2s4VW56ZnZFQ0hFcEN3NmhKd2VSWDgtVXpnYnRuYmNFb2VUTUJ2bmp1YzB3R3NXdE50c0lFc21UbHpFeGU0RzZoTTBwMWR1aldYUTV5MjZoaXBpdU1kVkpF?oc=5"
     ],
     [
       "2026-12-25",
       "BBC",
       "Why are tensions high between the US and Cuba right now?",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
+    ],
+    [
+      "2026-12-25",
+      "Al Jazeera",
+      "Trump says Rubio talks to Cuba \u2018a lot\u2019, calls island a \u2018failed nation\u2019",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5"
     ],
     [
       "2026-12-25",
@@ -102,24 +120,6 @@ window.feed = {
       "CBS News",
       "FIU expert outlines 3 possible scenarios for U.S. military action in Cuba as tensions rise",
       "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYkhqS2lhTTlWVnZrOXY4RUQwdEQyOWtEcElac0ZoclVyNjZyMGlKb2EzbkdKcWZPWHk2a3BYcVBRNTNITTBwUkNMY3JaZ19BQ0FPV0ptYkpNN0tsWnlPOGR1MEgyTWRJYXU4dFhkSjdtc296clRUWGF3ZUl4SWJWclJaNjlpS19DRG5TcGt2M3J5eTZrWVBoZ3Q1OA?oc=5"
-    ],
-    [
-      "2026-12-23",
-      "Al Jazeera",
-      "US military kills two people in strike on alleged drug boat in Caribbean",
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVJJOUdNcmNGWHlveDhBWTdKdU82R0JqTDVFSHZINWpaVXB6bjZLZ3ZWRnFiUDFzdjdlQ0tjS0xyZUp3UFNSVGRTTjdYUW9vRFIzalVSdXBrOENfX2lkeWR6TnpiZndJSmtNNFB1eHFvY0NhaDFrV0JXbGRsUHRNdm1tMG9VcGVuUHdvV1VkTHlOZk9vUGZ2MUNxeGxMTllkTHIwUlZqZlFHQ1M5MmdkejU3MlXSAboBQVVfeXFMUHFubVQwajdYMGJmRC0tdzRTRVB2MDh6dE5QaWxDbzRiNndDT3YxVjdnRU9IZm1kRTBQTTNweGV3LVpvZkpJREtNempvOTU2emxRa3JhdmJYcWtKUF9STEhUUXNXZ2NBckI3WVZFVnNQR1ZGR29GUHVORlhORWNjZkRTOWlyWVpneXBCaDIwMWlmak05VDVIWG41SXVnQkVXejF5UXB5RDJPZzVhWjJHMmRhMmVMTkxST1h3?oc=5"
-    ],
-    [
-      "2026-12-23",
-      "CNN",
-      "US military exercises near Cuba fuel fears of possible attack",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaHk4TV9oSzZCZlhMMW9jZ3FSYlFYc2ozOGtUdDNzcUN2WlRiUlZkTUUwMXRHSnBLVnZPaWxqMHZXdGdiX2xZa2dzMWJILXN0aE5Nald2djRzS3RTWFlGZTBuNFRhV1kzb281NXhKcHNKUEJ4Ty1QbGJsUFlIUlVTWXlKYUZqRmd6eHpoZV81bUp6ZUM2ZllFUUg3b0pScW1WMGtCVS02eWJnVFlhRkkxWHNhek5sTm04aDBhVg?oc=5"
-    ],
-    [
-      "2026-12-23",
-      "CNN",
-      "Trump\u2019s threats and a spiraling economic crisis deepen the Christmas misery for Cubans",
-      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVpwbDNEcFg4WnlaSHB5OVRQcW5KakE0Q1phclp0RHhLTzVhQmk2cXcwRTlQbzZpRVlYNE5seExicVRBUHhXN0Z2WlFrRDlSS29WbzYxRG45aFROd3VKWW1Db21DLTFNUXRDdjlkX3FQNGpXdEVMRXJKZVI4OFk1WEZpeEhibzFmSmVRVWVrbw?oc=5"
     ]
   ]
 }
