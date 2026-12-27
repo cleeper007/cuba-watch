@@ -1,6 +1,12 @@
 window.feed = {
-  "updated": "2026-12-27T06:06+00:00",
+  "updated": "2026-12-27T13:42+00:00",
   "items": [
+    [
+      "2026-12-27",
+      "NBC News",
+      "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5"
+    ],
     [
       "2026-12-27",
       "BBC",
@@ -10,8 +16,20 @@ window.feed = {
     [
       "2026-12-27",
       "Al Jazeera",
+      "Why have US lawmakers warned Trump over attacking Cuba?",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJhMG1zLXhrNGh5bzBQV0pJaXhPakVyenZuam9JY3dNRmdkQU9SanZBaTFjaTZSSmppTzd5SzhwcTFuMGx6RlpPUENlUVRaaGpleUE5S2dadnJYQzNILWowNkJMQ05oZUhQV0Z1NU9YakVuM1dZR182eXZWX1BYc2FxYTE1VFNzUWc4Q3BDd2FaRm5nOFJKb0JUR27SAaIBQVVfeXFMUG9PWl9RakRMMmhXNTUxNkNKaFl4R0tOcXBNczlSNUR1cW1iQlhmbC1PdkJueVFuM1Z3S2l4N25BMHhBZDByMlNJN0dUZVQxY19NTUxSMGhZRlRCcE1oWk9jNGlQQ1VxRUQ2VW85X3hPc204NjQzVkRZaHN4azVaOTlYdDVLY2RpSnVSZTJ5czRydHE2cVBQLWotS3NBX1pKTnp3?oc=5"
+    ],
+    [
+      "2026-12-27",
+      "Al Jazeera",
       "Dominican Republic seizes Cuba-bound fuel shipment",
       "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTF6b2dFMVJDZzUzYWZWcTZuY09Jd3VYaDVuTFRhUmZjV0lKUVg3Y003UXRWZWlucUtVRlp3RUtDbjZNclNyaDZLNVozTjBvMWhVcHJNMm5DWjYwRFlzMjU0T25Xcmw3SldIaWtpNzZIZ0stdVYxTkVqY2dHR00tdWIyTWZUQ0YzR2lNZWU0Zzdmc2tJWjZR0gGcAUFVX3lxTE1DVGlhQ0ExOUYyRVN1ZDhJMWZNQVVXTjdTX05mc1hYSVB1a0wyY3BIZnpvbUhaVUpTUnZvZWF2Mi1tWGZTdTZpSGhJcEh4QWJDbUdyZ0psMXpLNDJJVW9SZ2swTG4yVU9NLTVSUzlnVDBLQmdIc1lhTjVJRUkydE9BZTU5V0ZwelpjTTRHTXU4Y3VIXzVQcWdodXFlRA?oc=5"
+    ],
+    [
+      "2026-12-27",
+      "CBS News",
+      "Some South Florida Cuban Americans express hope as U.S. weighs military action against Cuba",
+      "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUlLR2E2alNKTklKS1dRUnJPOUJVUFJMWnRraUNPUWFIaWJpd1YwMy1meFEtbEJKMDk5Ni1SVnI1c1ZOYWNBOGIyY2hQXy02MzQtMUlCMHZrR0V5M1NSSW1zR1NMRGx4YnhfNFNlV01XU1R5XzI4S3NlOVRuVElDcGg4akQxS0pUVXNEeHp6TldSSV9mbHlSTURrYW14RXdFaDJjYQ?oc=5"
     ],
     [
       "2026-12-27",
@@ -33,27 +51,15 @@ window.feed = {
     ],
     [
       "2026-12-26",
-      "Al Jazeera",
-      "As the US threatens Cuba, what are the possible scenarios?",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9ZZkV5R056ODZ6TEhmS2tzbVFYQk9jdWM4bTJTaXJ2NG9WeTNtTzBkOGxkRFlMTlR0dlFoMXhlLUpuc3hwM1J3NS03andNbm5DQm8zaW9PMEhUbTJkV1NINTdJamZIakhJaTZuVmFXMXJjX2NjN0dPWGE4ODF0Z05acmw2OWt5RzNkT1lRSXNaMUFyT0RRcFJuWGZ3WmfSAaQBQVVfeXFMTWlfTnZ4azlSUHFjLVEyTU1HVG93b0w4MHdETzhSeHktdFh3aWpBbjBlS2lJR3FxbThDNXFqemtXTEJucWdVdHN1aGFsWW1PNWlZanZvVnZWaUZPMkczdk1wdlQ2eXhHX1lUaFA3YUk4Ym5NSFk1cWdhcHVzdkdZTTJnUlJfM18wRm5GZXk3ZGZCWm9DNnh5RzB1eVh4UjdvS3N4eGo?oc=5"
-    ],
-    [
-      "2026-12-26",
       "BBC",
       "Why are tensions high between the US and Cuba right now?",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5"
     ],
     [
       "2026-12-26",
-      "NBC News",
-      "U.S. warship spotted near Cuba as Trump weighs military action",
-      "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5"
-    ],
-    [
-      "2026-12-26",
       "Al Jazeera",
-      "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5"
+      "As the US threatens Cuba, what are the possible scenarios?",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVE9ZZkV5R056ODZ6TEhmS2tzbVFYQk9jdWM4bTJTaXJ2NG9WeTNtTzBkOGxkRFlMTlR0dlFoMXhlLUpuc3hwM1J3NS03andNbm5DQm8zaW9PMEhUbTJkV1NINTdJamZIakhJaTZuVmFXMXJjX2NjN0dPWGE4ODF0Z05acmw2OWt5RzNkT1lRSXNaMUFyT0RRcFJuWGZ3WmfSAaQBQVVfeXFMTWlfTnZ4azlSUHFjLVEyTU1HVG93b0w4MHdETzhSeHktdFh3aWpBbjBlS2lJR3FxbThDNXFqemtXTEJucWdVdHN1aGFsWW1PNWlZanZvVnZWaUZPMkczdk1wdlQ2eXhHX1lUaFA3YUk4Ym5NSFk1cWdhcHVzdkdZTTJnUlJfM18wRm5GZXk3ZGZCWm9DNnh5RzB1eVh4UjdvS3N4eGo?oc=5"
     ],
     [
       "2026-12-26",
@@ -64,8 +70,26 @@ window.feed = {
     [
       "2026-12-26",
       "Al Jazeera",
+      "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5"
+    ],
+    [
+      "2026-12-26",
+      "NBC News",
+      "U.S. warship spotted near Cuba as Trump weighs military action",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5"
+    ],
+    [
+      "2026-12-26",
+      "Al Jazeera",
       "US warship spotted off Cuban coast as fears of a strike grow",
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5"
+    ],
+    [
+      "2026-12-26",
+      "CNN",
+      "US flexes military muscle as Trump weighs potential Cuba attack",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5"
     ],
     [
       "2026-12-26",
@@ -94,32 +118,8 @@ window.feed = {
     [
       "2026-12-26",
       "CNN",
-      "US flexes military muscle as Trump weighs potential Cuba attack",
-      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNFdKUEpUTEUwQmpCY3R2TldvdkFqTTJwd1ZWek9oUFBUS2QwWk5TZm9sdWNqWndWR2JBdmM3Q1lxYUJKajVyV0ZqM0hJVmZJWWptSkJqVElpc3NFc3kzZkNaUUVVYkE?oc=5"
-    ],
-    [
-      "2026-12-26",
-      "CNN",
       "US warship off Cuba as fears of military strike mount",
       "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVJZcEVGY0s2dmZOOVlVcVdMeGNxR042YmZGSkNrbGEtRlJYMnU5QzN6cUU4ODZ2ejZZbG9JYXExaHpPZmNSb0N0UDdrSkJZbFg5WHdZdDZNN3dQSmlpU3BVSE1CaklFOERvZmd0QTY1QXI4Wk1wRmk5cldKRzRYc0huZ0NKRnZITVpvRjdxQkVseW5QQzBQRXZQTEJ0M0pLY1h5ckk5STZRYV8tNm8zUVhR?oc=5"
-    ],
-    [
-      "2026-12-26",
-      "Al Jazeera",
-      "US warship spotted off Cuban coast as fears of strike grow",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5"
-    ],
-    [
-      "2026-12-25",
-      "AP News",
-      "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5"
-    ],
-    [
-      "2026-12-25",
-      "PBS",
-      "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNa1RSX0h5dW8wN05xSGdJNE81Q0ZkcjlQR2w2d1N4dTZ4NHhhVmlGZ1dyMHZzOWVfNUtTVmdCai1BeXZyQ2l6RE9GTUxVSUx6bXEzblhibElMX0RkcEx2elZ2V19LaURlS0RvSDFWVWI5ejNUcTBVUEx5YnNyNzl1TnJoRGhEbkpMbFlBZUM4UUlUakM4NW1HYjhIUTQxYk5NRF81ZWhxRWI1a3cyRTFkM0tOVklSSWNoUHJCOGd2LVlTdw?oc=5"
     ]
   ]
 }
