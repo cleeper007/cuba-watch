@@ -1,11 +1,17 @@
 window.feed = {
-  "updated": "2026-12-29T20:13+00:00",
+  "updated": "2026-12-30T06:54+00:00",
   "items": [
     [
-      "2026-12-29",
-      "NPR",
-      "U.N. Security Council to hold emergency meeting on Trump\u2019s Cuba attack",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5"
+      "2026-12-30",
+      "Reuters",
+      "Trump pressured to justify Cuba attack as US vows to drive out communism",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5"
+    ],
+    [
+      "2026-12-30",
+      "The Guardian",
+      "Experts and officials question what\u2019s next after Trump\u2019s strikes on Cuba",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlVqSHF0S1RMdGtCcWhKZGhUQnB1em5SNDU5ZXUwektUUWc3TDRybm1zRndoY2dnUm5fV2d2dEUzbEd6UDk5SXFDNTEzZnNlODNNQnFZa1J5UXBXTmxrMHVuclQ1REt5SWJJX0FmVHBTSk5Zc3l1TVc3MHdxUFdvMFZoMHY?oc=5"
     ],
     [
       "2026-12-29",
@@ -15,9 +21,27 @@ window.feed = {
     ],
     [
       "2026-12-29",
-      "AP News",
-      "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5"
+      "NPR",
+      "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "PBS",
+      "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting",
+      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "PBS",
+      "Experts assess fallout and stakes of U.S. strikes on Cuba",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVdDMVlNeVFqakVCUUwwRkVBUG5lRm5FX0hCelNvRHB6Q1RlckRueG9EWnVMZ3BUZnFyQ1YtQ3F2Q1pUSm5vN0NzT0RWZklsR1lkUUdYNWljUlg3MWZfRGVKQVlCTUUzODgtVl9QbjBvS21SZEdGeUJGS2M3WWlzVVpkLTNFYVZDOEhHTUduRDNDaGRP?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "PBS",
+      "What the U.S. demanded from Cuba before launching military attack",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxObVRWYjZXOEI0aEh6ZGRBUGo4SzhQbEdseVRPT2ZZYTVWT3RQUktQOG5pM2lENC1SWG5RYjFwMU9JT2dxdGFhRVowRkIwVXg0SEV0QUxhUWdVdE1QclF0ZVB1NzNJTXBFQW40ckFFRXpqeGJLUGJSWXV6WEcxRXpCX0hleEtqNlZoVG9CY0hxVE9vOENkMUV0OC13c3FzQ2s?oc=5"
     ],
     [
       "2026-12-29",
@@ -28,8 +52,26 @@ window.feed = {
     [
       "2026-12-29",
       "PBS",
-      "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting",
-      "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkVCM3hJRU5PVXZYRjA3V3FlOVNKZXRHNDJTYVdEM2xPVWdlUkZmNDVCUWIxcHcwekxWZGpWeU5RZ2p2R3BwREQxQVlXS2xoeThLdlNtZ2hsOUJ6NlM0YlM4WTFlbXdyazk3cW0yYXp0RGloUjRXclBCM1NYX0RmRVBCMlNLc2VUZDlDcUdnTEo2cUJrUTRhTjU0d0Mwa0xpdTdDbUxPNHB0RmUwQnF2OXBlLVEzQkNSLW9kc29Mdzg?oc=5"
+      "North Korean leader condemns U.S. over Cuba strike and vows to expand nuclear arsenal",
+      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYkduaVVOcENubENsSFJ4ZGJWMHJ1clA0QWF0WlZnUWxIdFVxbU11aTRqZDduV2J0ZVFoNnFBOUdfRE0wM29CQTNtSE45eGkwNGxrcU1KaDNwVHpYVmxWc0xiY3I5T0ZIaVNoZ1dsUkxoa0pVVEg2VEw4bjBBOGJPWHVDUDZxMDNMeFJrUUZkd3VseUNZaWFMR012NTJORlpaVnFVMGNOX1J4UThHc3dkWVFhcXMxUDdYY0RR?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "Al Jazeera",
+      "What does the US stand to gain from attacking Cuba?",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWpwTnl1WEtQWjV5T21meEN6SGJfMEpFVGxia29FLWxHRzlrbEZ5ckoyeTZia1dLRy1mS25VZ1Jfam42c2dLenl3ZVFwM3UxdERaN1NJX3k4Nk9fRTBIVVlIWFlhcXlxbUtPYlBLRFlYbzlFVDlqbFphb2dSOTJOTVpYQk1VaUg5aEZFRG83OWJmLWtOOS0w0gGcAUFVX3lxTE80bXRWcDZaNnRlNzI3M01zYnNfemtmNGtWRFgyOXJqNDd1S0VOTXhGUU5jbVU4djFFSEtYOXdzNHk5WTVwWVd6ZUlISXVFUzFDa0hPRkplemVTV3FtNUhvOWprdnZRdmhRQUExV0lyNldEcW05UzUyZElJM3FzQk9QN2VjZzM5alFodUZHdV96Y0RYV1ZLVGU2RlM0MQ?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "The Guardian",
+      "US isolated as UN security council members condemn attack on Cuba",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVhOTXozeERDd3F1UnVZamN4WEc2ZU9BUE9UYVJmRjJLRV9BYm9XN25Qa3k3by0xMnNlWjdhWFZYY0wzQkNhT0h6NDViT3YzXzZLUFRDMTBIVEdfVGF3MXQ2MlRmWlFCUVhiSnV1WTd0VDZiTFNrRmU5MjEzVkloWkxuazhFTnk2ZXNjWlZjeFFtNzhoMVZwOEJqMjFkNHRaVTV3SXpn?oc=5"
+    ],
+    [
+      "2026-12-29",
+      "The Guardian",
+      "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5"
     ],
     [
       "2026-12-29",
@@ -45,21 +87,9 @@ window.feed = {
     ],
     [
       "2026-12-29",
-      "The Guardian",
-      "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want",
-      "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GRGtWVl9zVUllWWhqQXByXzZKMlQwR1pjbTdoSENYSG9pTGlMVHY4YjVBb25yWXpHbU1ja0h1VUNyaHRWV0pMVThodGRVVkY0Y0RtM25UU3oydk5lLTR3QWdBVEYyUFZpNEJzSndqdw?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "Reuters",
-      "Trump faces mounting questions over Cuba strikes as US weighs next steps",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5"
-    ],
-    [
-      "2026-12-29",
       "Al Jazeera",
-      "What does the US stand to gain from attacking Cuba?",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeWpwTnl1WEtQWjV5T21meEN6SGJfMEpFVGxia29FLWxHRzlrbEZ5ckoyeTZia1dLRy1mS25VZ1Jfam42c2dLenl3ZVFwM3UxdERaN1NJX3k4Nk9fRTBIVVlIWFlhcXlxbUtPYlBLRFlYbzlFVDlqbFphb2dSOTJOTVpYQk1VaUg5aEZFRG83OWJmLWtOOS0w0gGcAUFVX3lxTE80bXRWcDZaNnRlNzI3M01zYnNfemtmNGtWRFgyOXJqNDd1S0VOTXhGUU5jbVU4djFFSEtYOXdzNHk5WTVwWVd6ZUlISXVFUzFDa0hPRkplemVTV3FtNUhvOWprdnZRdmhRQUExV0lyNldEcW05UzUyZElJM3FzQk9QN2VjZzM5alFodUZHdV96Y0RYV1ZLVGU2RlM0MQ?oc=5"
+      "Could Havana invoke Cuba\u2019s \u2018War of the Whole People\u2019 doctrine?",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5"
     ],
     [
       "2026-12-29",
@@ -75,51 +105,21 @@ window.feed = {
     ],
     [
       "2026-12-29",
-      "Al Jazeera",
-      "What\u2019s driving Marco Rubio, mastermind behind US strike on Cuba?",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhVNTF2UUYxSENIRE15YUJPUUJqUjZEVVd0cnJfNE1zbWZEZmVKSzB4RXR2czJOVFVWSkRSMUpyYmplZ3puQi02OEtTUC13c1Y2TkZzdmdkc2VSVUN5cVdaNDJsX1hfVUNmVEN0OWtTZklyd1ZRcHliSDRMdGdPeWVYRHRpM2FhX0QwaHRjRzNCTlhTRUxiQjlmNEMxM09RWWdtMFlR0gGrAUFVX3lxTE4tQzBEYkxjR0lxME1TSmY1WTNHWkQ1bVV6dkhUZl9tMnZRRG1wYnU2ZUR6cl9NcExZcENkbkZEOU1pWnJWSGF5YUVaaFRxSjlPOWJ6aWtSMFBiWm8tYzFVbEhsZElONE5sTFd0RDhlWWxDZDZybFV1cldfVWtVT05ZWDdFcDgzSnJCdEcydVBJdlkzMlhqU0xZWG0zeFg5X2ZzWkcxcW0xejFjSQ?oc=5"
-    ],
-    [
-      "2026-12-29",
       "BBC",
       "Trump chose a limited strike on Cuba - but what comes next is unclear",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTdkJJSWVTXzRaU1l5TWpvc2ZmV3laVkJMNHdQbzFCQVBHb0owd3gxZEdWaGNSdzVDS20zdXEyUnNrNnJZWklWY0pyNExqZERMaGt2TFBHWlNsbWs?oc=5"
     ],
     [
       "2026-12-29",
-      "The Guardian",
-      "Experts and officials question what\u2019s next after Trump\u2019s strikes on Cuba",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlVqSHF0S1RMdGtCcWhKZGhUQnB1em5SNDU5ZXUwektUUWc3TDRybm1zRndoY2dnUm5fV2d2dEUzbEd6UDk5SXFDNTEzZnNlODNNQnFZa1J5UXBXTmxrMHVuclQ1REt5SWJJX0FmVHBTSk5Zc3l1TVc3MHdxUFdvMFZoMHY?oc=5"
+      "Al Jazeera",
+      "UN Security Council members spar over US strike on Cuba, international law",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeFV2ejJIMWpTbVV5ZUVzaUZ2eDhrMXlob1FYYXY1ZmFETzNkMDg1SHJtb3lkU3ZFR3VFNlZzNlZaQ3JEa1FMdm1pT256VjMxVWFTQUN5b3BZSE1KOU5CSFAtZ2V1RGtoSGRCdGNDeWNXdjl1b2lEZElCRzV1ME5ackpHcTJSRU9sZGF0REtVNU1UaEU0YXV4NUhTZEh2S0N5YXQydzZOUldmNWpqQ00xX29ibndkUdIBuwFBVV95cUxPQlNGSkRMX1pFN012eTFwN25feHAzY2FFanUzTnZIZlJmNnN6bkJ4WEI0QzBPTnh3eklEakJ1MEdpcjlyal93cERrZ1VCbmxwQW9FUjE0NzROSElCaDV3ZHBfQjVqV0FmcGJwenFpZW1iTlM3Ynh1VVlYUmtpUEJyaTFCeE4yRWYxdW9BMmFCQmpEdnpTVHBxVVNZRFlyc3g3ZVZjVEMtM1RkUDN6OURTajlneUR1MVg5NExz?oc=5"
     ],
     [
       "2026-12-29",
-      "The Guardian",
-      "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility test again",
-      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFFSckF2VnAzRVUxNFBPbVh3bVRySmtEcDRET0ZJY2hYX09vNGhRckxkcWRNZTlTRzRvbEFuUENqWjZJb2MzRGhkNE42dXZwaVVnWXlobG5ZM3QyRVBWRmp0ZDMtQkZ0VEtoNDlUMjB2c3JPaGxpdHQ1cHkzUG5vM2U2UU9UVE5ReVdUV2VKNzh0Ni1Vb3pOSWJYRG5odnRKVkdNSWhoa2t2clFzdXRUNl92Vl9kV0ZD?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "BBC",
-      "How the rivalry between the US and Cuba began",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XWTY2ZUtzazVKT3NNTFU0VE93WFNnbXZCbVBZSDU1QnNtNjYwVW9GRFhwNy01dWZ1REJOaFNodjNLTm9rTGRWRlplWklRNV94VlRoSHJ5NXpQVGM?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "The Guardian",
-      "First Thing: Cuba says \u2018nobody here surrenders\u2019 as Trump threatens further attacks",
-      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYkJHLW1STURlOVB2aU1JS052VmhLaDlWOWNvM3NSczctelNCTnROY3YtTUtsa2RvREkwXzF4N3RUMHlMZWZuVmF0M0hTLU8wdzJpRElSZnJ4ZUZJWGRJT05IU1RybDlUWTg2bm1oVld2b0V6d3VIQUlUSUN3MjZiajI5bXRqVDkteW1NUThYMVMwQ2FpV2pQVVk4OVltRldzbVJMMnI5b18wWDBkQS1ibE5UZnF2bzQ1TldIMmpYQ2ozaHJEZUE?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "CNN",
-      "The former Commander of SOUTHCOM analyzes the Trump administration's reasons for striking Cuba",
-      "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVFFtNElQS2czSXlXaDBrQjlXOGp3ZHRXbElmTTY2MWVLcHYwQkhwUDBPSXRoOC04ZFZ1Y21qM3h4VmJsMHBqbkJoMVpOM3pfNjNmTWkwNUlZWElVbkJjUEdMMU5VMDVacGNBT1lDb2t6T0oxUTB4dnI5ZmMwcHZmelR3Mmp5dlFPWDc1NkwxSkFWZTUtVGIxSEl2bDdFb19MZzRxWUo4RzN4WkRYNEpoaURJanRuM2o0ZVN0V0lSanplRDF4MHlpelA0ME1SdDZkcFJKUUhKWWJBUE5UMmc?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "Reuters",
-      "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+      "Al Jazeera",
+      "What\u2019s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhVNTF2UUYxSENIRE15YUJPUUJqUjZEVVd0cnJfNE1zbWZEZmVKSzB4RXR2czJOVFVWSkRSMUpyYmplZ3puQi02OEtTUC13c1Y2TkZzdmdkc2VSVUN5cVdaNDJsX1hfVUNmVEN0OWtTZklyd1ZRcHliSDRMdGdPeWVYRHRpM2FhX0QwaHRjRzNCTlhTRUxiQjlmNEMxM09RWWdtMFlR0gGrAUFVX3lxTE4tQzBEYkxjR0lxME1TSmY1WTNHWkQ1bVV6dkhUZl9tMnZRRG1wYnU2ZUR6cl9NcExZcENkbkZEOU1pWnJWSGF5YUVaaFRxSjlPOWJ6aWtSMFBiWm8tYzFVbEhsZElONE5sTFd0RDhlWWxDZDZybFV1cldfVWtVT05ZWDdFcDgzSnJCdEcydVBJdlkzMlhqU0xZWG0zeFg5X2ZzWkcxcW0xejFjSQ?oc=5"
     ]
   ]
 }
