@@ -1,11 +1,23 @@
 window.feed = {
-  "updated": "2026-12-31T20:00+00:00",
+  "updated": "2027-01-01T07:19+00:00",
   "items": [
     [
+      "2027-01-01",
+      "PBS",
+      "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5"
+    ],
+    [
       "2026-12-31",
-      "Reuters",
-      "Trump's Cuba strikes open new chapter with no clear endgame",
-      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+      "NBC News",
+      "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5"
+    ],
+    [
+      "2026-12-31",
+      "BBC",
+      "Trump says US working to get stranded Americans out of Cuba",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5"
     ],
     [
       "2026-12-31",
@@ -21,6 +33,12 @@ window.feed = {
     ],
     [
       "2026-12-31",
+      "Reuters",
+      "Trump's Cuba strikes open new chapter with no clear endgame",
+      "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5"
+    ],
+    [
+      "2026-12-31",
       "PBS",
       "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5"
@@ -30,12 +48,6 @@ window.feed = {
       "Reuters",
       "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "NPR",
-      "Five moments that defined the U.S.-Cuba relationship",
-      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3gzSzRuV2tOWGszcVdERUZLdlNsb1NPVlNoaEFJeV9RalFnVHlFTGh2MlljaEJPWEczenVDMTRRc2NiOTBYakFkZjRHU2pBdEpYbi1GU0p6ajNHMWNjRmpWb1h0MzJ1RF9YWlRNQXhmVDJTUUVrSDd5SHJiLUk5d1pJcjlhWVJQMHVJZmY0OVlZamNYbVBxOE9B?oc=5"
     ],
     [
       "2026-12-30",
@@ -57,15 +69,21 @@ window.feed = {
     ],
     [
       "2026-12-30",
-      "Reuters",
-      "Trump pressured to justify Cuba attack as US vows to drive out communism",
-      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5"
-    ],
-    [
-      "2026-12-30",
       "BBC",
       "Trump says US talking to Cuba 'on daily basis' after strikes",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5"
+    ],
+    [
+      "2026-12-30",
+      "NPR",
+      "Five moments that defined the U.S.-Cuba relationship",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX3gzSzRuV2tOWGszcVdERUZLdlNsb1NPVlNoaEFJeV9RalFnVHlFTGh2MlljaEJPWEczenVDMTRRc2NiOTBYakFkZjRHU2pBdEpYbi1GU0p6ajNHMWNjRmpWb1h0MzJ1RF9YWlRNQXhmVDJTUUVrSDd5SHJiLUk5d1pJcjlhWVJQMHVJZmY0OVlZamNYbVBxOE9B?oc=5"
+    ],
+    [
+      "2026-12-30",
+      "Reuters",
+      "Trump pressured to justify Cuba attack as US vows to drive out communism",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5"
     ],
     [
       "2026-12-30",
@@ -102,24 +120,6 @@ window.feed = {
       "BBC",
       "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
       "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdHdpMlY4MzVuck9vUW1XcXM1TlpqRDdXUVhlZ0xpS3NTYkpNaF9CN3NCcnV1WUNaLU84VVR1eG1zZFVtX0NKdk03WlU4OEZnUXBvRHpaLURQRzA?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "The Guardian",
-      "Experts and officials question what\u2019s next after Trump\u2019s strikes on Cuba",
-      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYlVqSHF0S1RMdGtCcWhKZGhUQnB1em5SNDU5ZXUwektUUWc3TDRybm1zRndoY2dnUm5fV2d2dEUzbEd6UDk5SXFDNTEzZnNlODNNQnFZa1J5UXBXTmxrMHVuclQ1REt5SWJJX0FmVHBTSk5Zc3l1TVc3MHdxUFdvMFZoMHY?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "NPR",
-      "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5"
-    ],
-    [
-      "2026-12-29",
-      "AP News",
-      "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-      "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5"
     ]
   ]
 }
