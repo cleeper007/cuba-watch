@@ -1,6 +1,18 @@
 window.feed = {
-  "updated": "2027-01-01T07:19+00:00",
+  "updated": "2027-01-01T20:09+00:00",
   "items": [
+    [
+      "2027-01-01",
+      "PBS",
+      "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
+      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5"
+    ],
+    [
+      "2027-01-01",
+      "PBS",
+      "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDJhU0pTWFVLX2lqOHZuRzY1M2oxVHVJb09waUxOTGVUbzFCUXotRW5qQzR4SjZjV2tad1dUekJUZFVUamwxa2d3MWlXOER5MGRMc1FFemw2VnpqcHZnRUFsUXpISXRSSGRKNEQ3VTdXaUJIb184N1VkR2FGQ3ZodTBsQlltckhYRWN0bVh2TERQVlBWSEZqTmEweFVIbWxGXzJOaVZvNUlvVEJtSENkRGpOaGxDdFZXc1E4SER4SWZ5QjlvOXR2UmkzVjJweXNNLVE?oc=5"
+    ],
     [
       "2027-01-01",
       "PBS",
@@ -8,22 +20,22 @@ window.feed = {
       "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5"
     ],
     [
+      "2027-01-01",
+      "BBC",
+      "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5"
+    ],
+    [
+      "2027-01-01",
+      "Al Jazeera",
+      "Latin America\u2019s failure to stand together on Cuba emboldens Trump",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0tSaXdydWZSNFgyWXhUZVk1SF95bGZVb3h6dmVSamVBcHEzOTRJLXVtRVFWaDFTWTRYTUotbDEtY3dfQ01KMG9RUm1zSnZqcGwwTzJHMWpfd00wTXFGNmZmQTEwV2VNY3c0ekNRRFdIRjhNSTZNOXZNMXFDVjJ3Yl9qeXdLOTNXU1FmTUt1d0hMOHRndHdwRzNRc3F4VVRsMldBVko4ZV94VlZJ0gGyAUFVX3lxTFBwUEFpUGFGcktaeDgwTU8yckl1S1EyUGZmQnlGY0FjQWNvelpaU2NkcmJIN0NZTUY5bFZ3Y0NfT0o5T2NNTk9fUjVPUXpMWk4zSkVjbW1TbVdlZUZXTHlxNlZxTjhKWGV0OC13TEVVUGVwZFFJc2doVDlodlhobGR2OE5mc0c0Rmg2M2s3MGpWM05pek4tem9RWGRSTDBfeGdnNEVlU184VHZrM3MtdFgyN0E?oc=5"
+    ],
+    [
       "2026-12-31",
       "NBC News",
       "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
       "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5"
-    ],
-    [
-      "2026-12-31",
-      "BBC",
-      "Trump says US working to get stranded Americans out of Cuba",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5"
-    ],
-    [
-      "2026-12-31",
-      "NBC News",
-      "Trump sends formal war powers notification on Cuba to Congress",
-      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5"
     ],
     [
       "2026-12-31",
@@ -39,6 +51,18 @@ window.feed = {
     ],
     [
       "2026-12-31",
+      "BBC",
+      "Trump says US working to get stranded Americans out of Cuba",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5"
+    ],
+    [
+      "2026-12-31",
+      "NBC News",
+      "Trump sends formal war powers notification on Cuba to Congress",
+      "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGw3a21FUnZDVEtfLUNydzV0WXFxbHFrbElnMXFoeENuNzFWalBIR2RvRnZaQlpob2FyYV9SN09WRTF5Z0QwVnpSbWVmMnJ1RWZ6N21QTkFvMVc0TDJJcjVySGRkM0NQVXI5aFhXR1E2T2xzd2JvSXRDLUdNaUc0NGZYdnp1X3M3WUZQdmFHY0xLSDdaVGt0dmdHcnMxVHZRUEhQejRkbXJkQkUyWmlfckN3WDBaaVVERDNtYTV3?oc=5"
+    ],
+    [
+      "2026-12-31",
       "PBS",
       "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5"
@@ -48,6 +72,12 @@ window.feed = {
       "Reuters",
       "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+    ],
+    [
+      "2026-12-30",
+      "BBC",
+      "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5"
     ],
     [
       "2026-12-30",
@@ -66,12 +96,6 @@ window.feed = {
       "The Guardian",
       "Cuban Americans in Miami optimistic after US attack: \u2018A free Cuba will start new businesses\u2019",
       "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDFsOFZEQ1BsZGQ1NURqMkdobTNOTmdNVmM1a0R1aWRwT0h0U2c4UU16VENMd2Joc1NKTWJENnE3bGVPeWJtQnRFTUlVeVZDbEhxTmdudmJCeDBrSjhzM1BKNnN2RWFsTjRqN3VCeHVteXA3ZklMVkpvWDlIcEFkblhfem91NUdCRS01Qm1IQm9nM3daU1JVSQ?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "BBC",
-      "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5"
     ],
     [
       "2026-12-30",
@@ -96,30 +120,6 @@ window.feed = {
       "PBS",
       "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWMwTU5OZkktWG1rZFZyakdpbFRBSmhKSU9HV1NSNjdqeXI1aGgzTUhXQnQwdnRDMmxrejV6b19KMVBIajBUYWktR2txbndEUTBRRnlJR3lxQ1o1U3FteDh3MTFVaG1sajdlNi1ISldKdUxydmlfdlNmYnBDOXp4NFNMWnNXTXY3SUdGQUdjWGVGZk0zc3FfRVMzVFV3WFR2SEhIVzhPbjJiclQ3c1dqai1TWXJaVTg?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "BBC",
-      "What reasons are US leaders giving for Cuba strikes?",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "Reuters",
-      "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "BBC",
-      "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5"
-    ],
-    [
-      "2026-12-30",
-      "BBC",
-      "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
-      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qdHdpMlY4MzVuck9vUW1XcXM1TlpqRDdXUVhlZ0xpS3NTYkpNaF9CN3NCcnV1WUNaLU84VVR1eG1zZFVtX0NKdk03WlU4OEZnUXBvRHpaLURQRzA?oc=5"
     ]
   ]
 }
